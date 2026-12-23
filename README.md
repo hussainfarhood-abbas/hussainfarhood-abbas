@@ -1,4 +1,4 @@
-# Hi, I'm Hussain 👋
+# Hi, I'm Hussein 👋
 I'm a web developer who enjoys building clean, responsive websites.
 
 ## Skills
